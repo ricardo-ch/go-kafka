@@ -1,6 +1,6 @@
 module github.com/ricardo-ch/go-kafka/v4
 
-go 1.26.0
+go 1.26.12
 
 require (
 	github.com/IBM/sarama v1.61.1

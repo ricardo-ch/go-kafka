@@ -1,6 +1,6 @@
 module ricardo.ch/go-kafka/example/consumer-tracing
 
-go 1.26.11
+go 1.26.12
 
 replace github.com/ricardo-ch/go-kafka/v4 => ../../../go-kafka
 
